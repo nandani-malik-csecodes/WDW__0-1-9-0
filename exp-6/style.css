@@ -1,0 +1,38 @@
+/* simple reset */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+
+/* layout */
+body { background: #f7f8fb; color: #111; padding: 20px; }
+
+/* header (block element) */
+.site-header {
+  display: block;         /* block */
+  background: #222;
+  color: #fff;
+  padding: 12px;
+  text-align: center;
+  margin-bottom: 18px;        /* margin */
+}
+
+/* container */
+.container { max-width: 420px; margin: 0 auto; }
+
+/* product card */
+.product-card {
+  background: #fff;
+  border: 1px solid #e0e4ef;     /* border */
+  padding: 12px;             /* padding */
+  width: 100%;              /* width */
+  height: auto;           /* height (auto) */
+  border-radius: 6px;
+}
+
+/* image sizing */
+.product-image {
+  width: 100%;             /* width */
+  height: 200px;           /* height */
+  object-fit: cover;
+  display: block;         /* block-level image */
+  margin-bottom: 10px;
+  border: 1px solid #ddd;      /* border */
+}
